@@ -1,0 +1,21 @@
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "server/Dockerfile"
+watchPatterns = [
+  "server/**",
+  "migrations/**",
+  ".env.example",
+  "Procfile",
+  "railway.toml"
+]
+
+[deploy]
+startCommand = "pm2-runtime ecosystem.config.cjs"
+healthcheckPath = "/health"
+healthcheckTimeout = 120
+restartPolicyType = "ALWAYS"
+restartPolicyMaxRetries = 10
+
+[environments.production.deploy]
+startCommand = "pm2-runtime ecosystem.config.cjs --env production"
+

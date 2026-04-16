@@ -1,0 +1,8 @@
+{
+  "mode": "agentic",
+  "train_samples": 144,
+  "val_samples": 24,
+  "max_sections": 7,
+  "seed": 42
+}
+

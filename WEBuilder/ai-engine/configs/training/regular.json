@@ -1,0 +1,8 @@
+{
+  "mode": "regular",
+  "train_samples": 128,
+  "val_samples": 24,
+  "max_sections": 6,
+  "seed": 42
+}
+

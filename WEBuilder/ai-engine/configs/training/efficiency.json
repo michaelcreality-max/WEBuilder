@@ -1,0 +1,8 @@
+{
+  "mode": "efficiency",
+  "train_samples": 112,
+  "val_samples": 20,
+  "max_sections": 5,
+  "seed": 42
+}
+
